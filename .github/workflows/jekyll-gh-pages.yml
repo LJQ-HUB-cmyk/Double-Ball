@@ -9,6 +9,10 @@ on:
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
+  # 每周二、周四、周日 22:00 北京时间（UTC 14:00）自动运行
+  schedule:
+    - cron: '0 14 * * 2,4,0'
+
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
   contents: read
